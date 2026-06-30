@@ -1,0 +1,205 @@
+.services-page{
+
+padding:60px 8%;
+background:#fff;
+
+}
+
+.service-hero{
+
+text-align:center;
+margin-bottom:70px;
+
+}
+
+.service-hero h1{
+
+font-size:52px;
+font-weight:700;
+color:#111827;
+
+}
+
+.service-hero p{
+
+color:#6B7280;
+font-size:18px;
+margin:20px 0;
+
+}
+
+.search-box{
+
+width:700px;
+margin:auto;
+height:65px;
+display:flex;
+align-items:center;
+padding:0 25px;
+border-radius:40px;
+background:white;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.search-box input{
+
+flex:1;
+border:none;
+outline:none;
+font-size:18px;
+padding-left:20px;
+
+}
+
+.popular{
+
+margin-bottom:70px;
+
+}
+
+.popular h2{
+
+margin-bottom:25px;
+
+}
+
+.chips{
+
+display:flex;
+flex-wrap:wrap;
+gap:18px;
+
+}
+
+.chips button{
+
+padding:14px 25px;
+border:none;
+border-radius:40px;
+background:#EEF4FF;
+color:#2563EB;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.chips button:hover{
+
+background:#2563EB;
+color:white;
+
+}
+
+.services-grid h2{
+
+margin-bottom:30px;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:35px;
+
+}
+
+.service-card{
+
+background:white;
+border-radius:25px;
+padding:35px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+
+}
+
+.service-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.service-icon{
+
+height:70px;
+width:70px;
+border-radius:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:32px;
+
+}
+
+.service-card h3{
+
+margin:25px 0 10px;
+
+}
+
+.service-card p{
+
+color:#6B7280;
+
+}
+
+.card-bottom{
+
+display:flex;
+justify-content:space-between;
+margin-top:25px;
+
+}
+
+.card-bottom button{
+
+border:none;
+background:#2563EB;
+color:white;
+padding:12px 22px;
+border-radius:30px;
+display:flex;
+align-items:center;
+gap:8px;
+cursor:pointer;
+
+}
+
+.custom-service{
+
+margin-top:100px;
+padding:70px;
+text-align:center;
+border-radius:30px;
+background:#EEF4FF;
+
+}
+
+.custom-service h2{
+
+font-size:40px;
+
+}
+
+.custom-service p{
+
+margin:20px auto;
+width:600px;
+color:#6B7280;
+
+}
+
+.custom-service button{
+
+padding:15px 35px;
+border:none;
+border-radius:35px;
+background:#2563EB;
+color:white;
+font-size:17px;
+cursor:pointer;
+
+}
